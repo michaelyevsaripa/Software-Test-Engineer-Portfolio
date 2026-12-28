@@ -138,4 +138,5 @@ Bachelor of Science in Information Systems
 
 > 💡 **Tip:** Download the PDF version of my resume from this repository for a detailed overview of my professional experience and qualifications.
 
-> 📄 [Download Resume (PDF)](Resume(MichaelYevgenySaripa).pdf)
+> 📄 [Download Resume (PDF)](Resume_MichaelYevgenySaripa_updated (1).pdf
+)
