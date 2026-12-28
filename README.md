@@ -2,7 +2,7 @@
 
 # 📄 My Resume
 
-I'm a Software Test Engineer with experience in manual and automated testing, API testing, database validation, mobile testing, and software quality assurance. I enjoy finding bugs, improving software quality, and ensuring applications meet functional and business requirements.
+QA professional with 5+ years of experience in manual and automated testing. Skilled in Cypress (TypeScript), API testing with Postman, and SQL data checks. Experienced in Agile teams, regression testing and defect tracking.
 
 Currently working as a Software Test Engineer, building Cypress (TypeScript) tests and testing AI skills and tools in an MCP (Model Context Protocol) project.
 
@@ -11,11 +11,11 @@ Currently working as a Software Test Engineer, building Cypress (TypeScript) tes
 - 🧪 5+ years of experience in **Software Testing and Quality Assurance**
 - 🔍 Skilled in **Functional Testing, API Testing and Penetration Testing**
 - 💻 Experienced in **Web, Desktop, and Mobile Application Testing**
-- 🤖 Experienced with **Automation Testing using Cypress (TypeScript)**
 - 🔗 Experienced in **Penetration Testing using Postman and BurpSuite**
 - 🔐 Tested **authentication and authorization** workflows (JWT, Cognito)
 - 🧩 Testing **AI skills and tools** in an MCP project
 - 📊 Experienced in **SQL, MySQL, and Database Validation**
+- 🤖 Familiar with **Automation Testing using Cypress (TypeScript) and Selenium**
 - 🌐 Experienced in cross-browser testing using **BrowserStack and LambdaTest**
 - 📂 Experienced in creating Test Scenarios, Test Cases, and Bug Reports
 - 🚀 Passionate about improving software quality and delivering reliable applications
@@ -138,4 +138,4 @@ Bachelor of Science in Information Systems
 
 > 💡 **Tip:** Download the PDF version of my resume from this repository for a detailed overview of my professional experience and qualifications.
 
-> 📄 [Download Resume (PDF)](./Resume_MichaelYevgenySaripa_updated%20(1).pdf)
+> 📄 [Download Resume (PDF)](Resume(MichaelYevgenySaripa).pdf)
