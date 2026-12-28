@@ -11,11 +11,11 @@ Currently working as a Software Test Engineer, building Cypress (TypeScript) tes
 - 🧪 5+ years of experience in **Software Testing and Quality Assurance**
 - 🔍 Skilled in **Functional Testing, API Testing and Penetration Testing**
 - 💻 Experienced in **Web, Desktop, and Mobile Application Testing**
+- 🤖 Experienced with **Automation Testing using Cypress (TypeScript)**
 - 🔗 Experienced in **Penetration Testing using Postman and BurpSuite**
 - 🔐 Tested **authentication and authorization** workflows (JWT, Cognito)
 - 🧩 Testing **AI skills and tools** in an MCP project
 - 📊 Experienced in **SQL, MySQL, and Database Validation**
-- 🤖 Familiar with **Automation Testing using Cypress (TypeScript) and Selenium**
 - 🌐 Experienced in cross-browser testing using **BrowserStack and LambdaTest**
 - 📂 Experienced in creating Test Scenarios, Test Cases, and Bug Reports
 - 🚀 Passionate about improving software quality and delivering reliable applications
@@ -75,7 +75,7 @@ Currently working as a Software Test Engineer, building Cypress (TypeScript) tes
 *August 2023 – Present*
 
 - Write and maintain Cypress (TypeScript) UI tests.
-- Automate regression tests with Cypress, cutting testing time.
+- Developed Cypress smoke and regression suites that significantly reduced manual testing effort and execution time.
 - Perform manual testing of websites across multiple browsers, following the STLC.
 - Conduct mobile testing on actual mobile devices.
 - Perform online mobile testing using BrowserStack and LambdaTest.
